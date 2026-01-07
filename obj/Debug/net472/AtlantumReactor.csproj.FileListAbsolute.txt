@@ -7,3 +7,4 @@ C:\Users\crawf\TechtonicaMods\NewMods\AtlantumReactor\bin\Debug\net472\AtlantumR
 C:\Users\crawf\TechtonicaMods\NewMods\AtlantumReactor\bin\Debug\net472\AtlantumReactor.pdb
 C:\Users\crawf\TechtonicaMods\NewMods\AtlantumReactor\obj\Debug\net472\AtlantumReactor.dll
 C:\Users\crawf\TechtonicaMods\NewMods\AtlantumReactor\obj\Debug\net472\AtlantumReactor.pdb
+C:\Users\crawf\TechtonicaMods\NewMods\AtlantumReactor\obj\Debug\net472\AtlantumReactor.sourcelink.json
